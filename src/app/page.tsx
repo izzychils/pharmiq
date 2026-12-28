@@ -8,6 +8,14 @@ import { AssistantDemo, Sources } from "@/components/sections/assistant-demo";
 import { Testimonials, Workflow } from "@/components/sections/social-proof";
 import { Faq, Pricing } from "@/components/sections/pricing";
 import { Cta } from "@/components/sections/cta";
+import { pageMetadata } from "@/lib/metadata";
+
+export const metadata = pageMetadata({
+  title: "Pharmiq — AI for pharmacy operations",
+  description:
+    "Pharmiq is pharmacy operations software: batch and expiry control, FEFO dispensing, prescription workflows, reorder planning and an assistant that shows its sources.",
+  path: "/",
+});
 
 export default function HomePage() {
   return (

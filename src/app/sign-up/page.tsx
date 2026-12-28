@@ -13,7 +13,7 @@ export default function SignUpPage() {
   return (
     <AuthShell
       title="Open your workspace"
-      subtitle="Fourteen days free. No card, no implementation fee, no lock-in."
+      subtitle="This opens a workspace with a sample pharmacy. No card needed, and nothing you enter is stored."
       footer={
         <>
           Already have an account?{" "}

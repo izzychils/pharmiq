@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Instrument_Serif, JetBrains_Mono, Manrope } from "next/font/google";
+import { SITE } from "@/lib/site";
 import "./globals.css";
 
 const sans = Manrope({
@@ -23,13 +24,13 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://pharmiq.online"),
+  metadataBase: new URL(SITE.url),
   title: {
     default: "Pharmiq — AI for pharmacy operations",
     template: "%s · Pharmiq",
   },
   description:
-    "Pharmiq is the AI operating system for pharmacies: batch and expiry control, FEFO dispensing, prescription workflows, reorder intelligence and a clinical assistant staff can actually audit.",
+    "Pharmiq is pharmacy operations software: batch and expiry control, FEFO dispensing, prescription workflows, reorder planning and an assistant that shows its sources.",
   icons: {
     icon: "/icon.svg",
   },
@@ -44,8 +45,8 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Pharmiq — AI for pharmacy operations",
     description:
-      "Batch-level inventory, expiry control, FEFO dispensing and a verified clinical assistant in one calm workspace.",
-    url: "https://pharmiq.online",
+      "Batch-level inventory, expiry control, FEFO dispensing and an assistant that shows its sources, in one calm workspace.",
+    url: SITE.url,
     siteName: "Pharmiq",
     type: "website",
   },
@@ -57,6 +58,34 @@ export const metadata: Metadata = {
   },
 };
 
+const structuredData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": `${SITE.url}/#organization`,
+      name: SITE.company,
+      url: SITE.url,
+      logo: `${SITE.url}/icon.svg`,
+      email: SITE.email,
+      description: SITE.description,
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Lagos",
+        addressCountry: "NG",
+      },
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${SITE.url}/#website`,
+      url: SITE.url,
+      name: SITE.name,
+      publisher: { "@id": `${SITE.url}/#organization` },
+      inLanguage: "en",
+    },
+  ],
+};
+
 export const viewport: Viewport = {
   themeColor: "#040a08",
   colorScheme: "dark",
@@ -65,7 +94,13 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${sans.variable} ${display.variable} ${mono.variable}`}>
-      <body>{children}</body>
+      <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+        />
+        {children}
+      </body>
     </html>
   );
 }

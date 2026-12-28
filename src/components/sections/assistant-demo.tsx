@@ -29,7 +29,7 @@ const OPENING: Message = {
   body: [
     "Good morning. I can see all three branches, 1,284 SKUs and today's dispensing queue. Ask me about stock, expiry or a medicine — I will show you the source I used.",
   ],
-  meta: "Pharmiq assistant · read-only access to your live stock",
+  meta: "Pharmiq assistant · read-only view of the sample pharmacy",
 };
 
 export function AssistantDemo() {
@@ -104,7 +104,7 @@ export function AssistantDemo() {
           </h2>
           <p className="mt-5 max-w-md text-[14px] leading-relaxed text-fog">
             “What expires in 30 days?” “What should I reorder?” “Is this safe for a
-            penicillin allergy?” The assistant answers from your live stock and a
+            penicillin allergy?” The assistant answers from the sample stock and a
             curated clinical reference set — and shows its working.
           </p>
 
@@ -285,8 +285,8 @@ export function Sources() {
           </h2>
           <p className="mt-5 max-w-md text-[14px] leading-relaxed text-fog">
             A pharmacy assistant that invents a contraindication is worse than no
-            assistant at all. Pharmiq retrieves from a curated reference set, names the
-            source behind each statement, and declines when the evidence is not there.
+            assistant at all. Pharmiq gives prepared, referenced answers, names the source behind
+            each statement, and declines when it has no answer.
           </p>
 
           <div className="mt-7 flex flex-wrap gap-2">
@@ -315,10 +315,10 @@ export function Sources() {
               </div>
               <ul className="mt-3 space-y-2 text-[12.5px] text-bone/80">
                 {[
-                  "Retrieves indications, dosing, interactions and contraindications.",
+                  "Covers indications, interactions and contraindications.",
                   "Cites the reference behind every clinical claim.",
                   "Flags allergy and interaction risks against the patient profile.",
-                  "Logs every query for the superintendent's review.",
+                  "Planned: logs every query for the superintendent's review.",
                 ].map((item) => (
                   <li key={item} className="flex items-start gap-2">
                     <Check className="mt-0.5 size-3.5 shrink-0 text-mint-400" aria-hidden />

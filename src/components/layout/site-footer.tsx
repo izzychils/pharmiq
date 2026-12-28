@@ -7,10 +7,10 @@ const COLUMNS = [
   {
     title: "Platform",
     links: [
-      { label: "Inventory & batches", href: "/platform" },
-      { label: "Expiry control", href: "/expiry" },
-      { label: "FEFO dispensing", href: "/fefo" },
-      { label: "Clinical assistant", href: "/assistant" },
+      { label: "Inventory & batches", href: "/#platform" },
+      { label: "Expiry control", href: "/#expiry" },
+      { label: "FEFO dispensing", href: "/#fefo" },
+      { label: "Clinical assistant", href: "/#assistant" },
       { label: "Reorders", href: "/dashboard/reorders" },
     ],
   },
@@ -20,18 +20,20 @@ const COLUMNS = [
       { label: "Open demo", href: "/dashboard" },
       { label: "Sign in", href: "/sign-in" },
       { label: "Create account", href: "/sign-up" },
-      { label: "Pricing", href: "/pricing" },
-      { label: "FAQ", href: "/faq" },
+      { label: "Pricing", href: "/#pricing" },
+      { label: "FAQ", href: "/#faq" },
     ],
   },
   {
     title: "Company",
     links: [
-      { label: "About", href: "/trust" },
-      // { label: "Company Verification", href: "/verify" },
-      { label: "Contact", href: `mailto:${SITE.email}` },
-      { label: "Clinical sources", href: "/sources" },
-      { label: "Security", href: "/sources" },
+      { label: "About", href: "/about" },
+      { label: "Products", href: "/products" },
+      { label: "Contact", href: "/contact" },
+      { label: "Company Verification", href: "/verify" },
+      { label: "Clinical sources", href: "/#sources" },
+      { label: "Privacy Policy", href: "/privacy" },
+      { label: "Terms of Service", href: "/terms" },
     ],
   },
 ] as const;
@@ -92,14 +94,14 @@ export function SiteFooter() {
         </div>
 
         <div className="mt-14 flex flex-col gap-4 border-t border-white/[0.07] pt-6 text-[12px] text-fog-faint sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} Pharmiq Health Technologies. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} {SITE.company}. All rights reserved.</p>
           <div className="flex flex-wrap items-center gap-5">
             <span className="inline-flex items-center gap-1.5">
               <ShieldCheck className="size-3.5 text-mint-500/70" aria-hidden />
               Supports professional judgement, never replaces it.
             </span>
             <a
-              href="https://pharmiq.online"
+              href={SITE.url}
               className="inline-flex items-center gap-1 transition-colors hover:text-mint-300"
             >
               pharmiq.online

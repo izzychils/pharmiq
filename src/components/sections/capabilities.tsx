@@ -69,12 +69,12 @@ const FEATURES = [
   },
   {
     icon: Barcode,
-    title: "Barcode intake",
+    title: "Barcode intake (planned)",
     copy: "Scan a pack to add a batch. Batch number, expiry and pack size land in the right fields.",
   },
   {
     icon: FileSearch,
-    title: "Audit trail",
+    title: "Audit trail (planned)",
     copy: "Who dispensed what, when, and which batch left the shelf. Exportable for inspections.",
   },
 ];
@@ -230,7 +230,7 @@ export function Capabilities() {
               <div>
                 <h3 className="text-[14px] font-semibold text-bone">Roles that match the pharmacy</h3>
                 <p className="mt-1.5 text-[12.5px] leading-relaxed text-fog-dim">
-                  Owner, superintendent, locum and counter staff each see what they should.
+                  Planned: owner, superintendent, locum and counter staff each see what they should.
                 </p>
               </div>
             </GlassCard>
@@ -240,7 +240,7 @@ export function Capabilities() {
         <Reveal delay={40} className="mt-10 flex flex-col items-start gap-3 sm:flex-row sm:items-center sm:justify-between">
           <p className="flex items-center gap-2 text-[12px] text-fog-dim">
             <PackageCheck className="size-4 text-mint-500" aria-hidden />
-            Every capability works out of the box on the 14-day trial.
+            Explore the workspace with a sample pharmacy, free and without an account.
           </p>
           <a
             href="/dashboard"

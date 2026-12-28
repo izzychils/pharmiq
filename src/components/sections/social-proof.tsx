@@ -9,7 +9,7 @@ const STEPS = [
     icon: Upload,
     step: "01",
     title: "Bring your stock in",
-    copy: "Upload a CSV or scan your shelves. Pharmiq maps medicines, strengths and batches, and flags anything ambiguous for review.",
+    copy: "Planned: upload a CSV and Pharmiq will map medicines, strengths and batches, and flag anything ambiguous for review.",
   },
   {
     icon: Boxes,
@@ -37,14 +37,14 @@ export function Workflow() {
       <div className="mx-auto w-full max-w-[1200px] px-5 py-24 sm:px-8 sm:py-28">
         <Reveal>
           <SectionHeading
-            eyebrow="Getting started"
+            eyebrow="How it will work in your pharmacy"
             title={
               <>
-                Live in a day, not a
-                <br className="hidden sm:block" /> <span className="display-italic">quarter</span>.
+                Four steps from your shelf
+                <br className="hidden sm:block" /> to a <span className="display-italic">system</span>.
               </>
             }
-            subtitle="No consultant, no six-week migration. The first branch is usually counting real stock before lunch."
+            subtitle="You can explore every screen today with a sample pharmacy. Bringing in your own stock is planned next."
           />
         </Reveal>
 
@@ -123,7 +123,7 @@ export function Testimonials() {
             with the pharmacy&apos;s written permission.
           </p>
           <a
-            href="/pricing"
+            href="/#pricing"
             className="inline-flex min-h-9 shrink-0 items-center gap-1.5 text-[12px] font-semibold text-mint-300 hover:text-mint-200"
           >
             Read the pilot notes

@@ -24,7 +24,7 @@ export function Cta() {
               on a <span className="display-italic text-mint-300">system</span>.
             </h2>
             <p className="mx-auto mt-5 max-w-md text-[14px] leading-relaxed text-fog">
-              Open the demo workspace and click around a real pharmacy. No signup, no sales
+              Open the demo workspace and click around a sample pharmacy. No signup, no sales
               call, no credit card.
             </p>
 
@@ -45,7 +45,7 @@ export function Cta() {
             </div>
 
             <ul className="mt-7 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-[11px] text-fog-dim">
-              {["Free 14-day trial", "Your data, exportable", "No implementation fee"].map(
+              {["Free to explore", "Sample pharmacy included", "No card needed"].map(
                 (item) => (
                   <li key={item} className="inline-flex items-center gap-1.5">
                     <Check className="size-3 text-mint-500" aria-hidden />

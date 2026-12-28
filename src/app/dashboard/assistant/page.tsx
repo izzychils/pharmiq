@@ -13,7 +13,7 @@ export default function AssistantPage() {
         actions={
           <span className="inline-flex items-center gap-1.5 rounded-full border border-mint-500/20 bg-mint-500/10 px-3 py-1.5 text-[10px] font-semibold text-mint-300">
             <span className="size-1.5 rounded-full bg-mint-500" />
-            3 branches connected
+            3 sample branches
           </span>
         }
       />

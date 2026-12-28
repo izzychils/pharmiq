@@ -152,7 +152,7 @@ export function ConsolePreview() {
             <KpiCard
               label="Expiring 30d"
               value="₦296k"
-              detail="4 batches"
+              detail="2 batches"
               tone="amber"
               icon={<CalendarClock className="size-3.5" aria-hidden />}
             />

@@ -19,8 +19,8 @@ export function Pricing() {
           <span className="display-italic text-fog">Paid back in one batch.</span>
         </h2>
         <p className="mx-auto mt-4 max-w-lg text-[14px] leading-relaxed text-fog">
-          Every plan includes the full inventory, expiry and FEFO engine. No per-seat
-          pricing, no charge for pharmacy assistants at the counter.
+          These are the planned prices for when paid plans open. Nothing is charged today, and
+          the workspace is free to explore.
         </p>
 
         <div className="mt-7 inline-flex items-center gap-1 rounded-full border border-white/[0.08] bg-white/[0.03] p-1">
@@ -99,7 +99,7 @@ export function Pricing() {
               </div>
 
               <a
-                href={plan.featured ? "/sign-up" : plan.price > 0 ? "/sign-up" : "mailto:hello@pharmiq.online"}
+                href={plan.featured || plan.price === 0 ? "/contact" : "/dashboard"}
                 className={cn(
                   "mt-6 flex min-h-11 items-center justify-center gap-2 rounded-full text-[12.5px] font-bold transition-all",
                   plan.featured
@@ -126,7 +126,7 @@ export function Pricing() {
 
       <Reveal delay={40} className="mt-8 flex items-center justify-center gap-2 text-[11.5px] text-fog-faint">
         <ShieldCheck className="size-3.5 text-mint-500/70" aria-hidden />
-        14-day trial on Counter and Group. Cancel before day 14 and pay nothing.
+        Paid plans are not open yet. No card is asked for.
       </Reveal>
     </section>
   );

@@ -394,7 +394,7 @@ export default function OverviewPage() {
 
       <p className="px-1 pb-2 text-[9.5px] text-fog-faint">
         Sample data from a demonstration pharmacy. Expiry dates shown against 5 November
-        2026. Last synced just now.
+        2026.
       </p>
     </div>
   );

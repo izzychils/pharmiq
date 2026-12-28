@@ -983,11 +983,11 @@ export const assistantPrompts = [
 export const assistantAnswers: Record<string, { body: string[]; sources?: string[]; meta?: string }> = {
   "Which medicines expire in the next 30 days?": {
     body: [
-      "Four batches fall inside 30 days, worth ₦296,600 at cost.",
-      "• Amoxicillin 500 mg · AMX-4471 · 64 packs · 18 Nov 2026 (13 days)\n• Artemether/Lumefantrine 80/480 mg · ART-2208 · 22 packs · 02 Dec 2026 (27 days)\n• Omeprazole 20 mg · OME-7710 · 10 packs · 19 Dec 2026 (44 days — outside window)",
+      "Two batches fall inside 30 days, worth ₦296,600 at cost. A third follows shortly after.",
+      "• Amoxicillin 500 mg · AMX-4471 · 64 packs · 18 Nov 2026 (13 days)\n• Artemether/Lumefantrine 80/480 mg · ART-2208 · 22 packs · 02 Dec 2026 (27 days)\n• Omeprazole 20 mg · OME-7710 · 10 packs · 19 Dec 2026 (44 days, outside the window)",
       "Recommended: move AMX-4471 to the front of the FEFO queue at Ikeja City, and raise a return request for any packs not dispensed by 12 Nov.",
     ],
-    meta: "Scanned 19 live batches across 3 branches",
+    meta: "Sample pharmacy · 19 batches across 3 branches",
   },
   "What should I reorder for Ikeja City?": {
     body: [
@@ -1070,7 +1070,7 @@ export const pricing = [
       "Prescription queue",
       "Email support",
     ],
-    cta: "Start free for 14 days",
+    cta: "Explore the workspace",
     featured: false,
   },
   {
@@ -1115,22 +1115,22 @@ export const faqs = [
   },
   {
     q: "Where does the clinical information come from?",
-    a: "The assistant retrieves from a curated reference set — national formularies, WHO guidance and manufacturer summaries — and shows the source behind every claim. When it cannot find a reliable source, it says so instead of guessing.",
+    a: "The assistant gives prepared answers and shows the source behind each one. When it has no answer, it says so instead of guessing. Searching national formularies and WHO guidance live is planned.",
   },
   {
     q: "How does FEFO actually work at the counter?",
-    a: "When a prescription is dispensed, Pharmiq ranks available batches by expiry date and puts the earliest-expiring valid batch first. If a user overrides the recommendation, the reason is recorded in the audit trail.",
+    a: "When a prescription is dispensed, Pharmiq ranks available batches by expiry date and puts the earliest-expiring valid batch first. Recording the reason when someone overrides that order is planned.",
   },
   {
     q: "Can I import my existing inventory?",
-    a: "Yes. Upload a CSV or Excel export from your current system; we map medicine names, strengths, brands and batch numbers, then flag anything ambiguous for review before it goes live.",
+    a: "Not yet. CSV and Excel import is planned. Today the workspace shows a sample pharmacy, so you can see how stock, batches and expiry are handled.",
   },
   {
     q: "Does it work when the internet drops?",
-    a: "The counter keeps a local cache of the active catalog and current batches, so dispensing can continue offline. Records sync when the connection returns, with conflicts surfaced for review.",
+    a: "Not yet. Offline dispensing that syncs when the connection returns is planned.",
   },
   {
     q: "How is patient data protected?",
-    a: "Records are encrypted in transit and at rest, access is role-based, and every clinical record view is logged. We do not sell data, and we do not use patient records to train third-party models.",
+    a: "The workspace holds sample data only, so no patient records are collected or stored. Before we accept real records, our privacy policy will state how they are protected and who can see them.",
   },
 ];

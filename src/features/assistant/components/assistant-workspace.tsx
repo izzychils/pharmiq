@@ -13,20 +13,16 @@ type Message = {
   meta?: string;
 };
 
-const SUGGESTIONS = [
-  ...assistantPrompts,
-  "Show me slow-moving stock",
-  "What is my value at risk this month?",
-];
+const SUGGESTIONS = assistantPrompts;
 
 const OPENING: Message = {
   id: 0,
   role: "assistant",
   body: [
-    "I have live access to stock, expiry and dispensing records across Ikeja City, Yaba Central and Lekki Phase 1.",
-    "Ask about a quantity, a batch, a supplier or a medicine. I will always show the record or reference I used — and I will tell you when I do not know.",
+    "I answer from the sample stock, expiry and dispensing records of Ikeja City, Yaba Central and Lekki Phase 1.",
+    "Choose one of the prepared questions. I will always show the record or reference I used — and I will tell you when I do not know.",
   ],
-  meta: "Read-only · 1,284 SKUs · 3 branches · last synced 2 minutes ago",
+  meta: "Read-only · 1,284 SKUs · 3 branches · sample data",
 };
 
 export function AssistantWorkspace() {
@@ -90,7 +86,7 @@ export function AssistantWorkspace() {
             <p className="text-[12px] font-semibold text-bone">Pharmiq assistant</p>
             <p className="flex items-center gap-1.5 text-[9.5px] text-mint-300/80">
               <span className="size-1.5 rounded-full bg-mint-500" />
-              Live stock · clinical references · audit logging on
+              Sample stock · prepared answers · sources shown
             </p>
           </div>
           <span className="ml-auto hidden items-center gap-1.5 rounded-full border border-white/[0.08] px-2 py-0.5 text-[8.5px] text-fog-faint sm:flex">

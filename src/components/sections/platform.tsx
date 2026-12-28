@@ -156,7 +156,7 @@ function InventoryPanel() {
         {[
           { label: "On shelf", value: "₦12.8m" },
           { label: "Below reorder", value: "6 items" },
-          { label: "Expiring 30d", value: "4 batches" },
+          { label: "Expiring 30d", value: "2 batches" },
         ].map((stat) => (
           <div key={stat.label} className="rounded-lg border border-white/[0.06] bg-white/[0.02] p-2.5">
             <p className="text-[9px] uppercase tracking-wide text-fog-faint">{stat.label}</p>

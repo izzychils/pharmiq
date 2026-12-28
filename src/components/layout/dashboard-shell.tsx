@@ -155,10 +155,10 @@ function SidebarContent({
         <div className="mx-1 rounded-xl border border-mint-500/15 bg-[linear-gradient(160deg,rgba(61,220,151,0.1),rgba(61,220,151,0.02))] p-3">
           <div className="flex items-center gap-1.5">
             <Sparkles className="size-3 text-mint-300" aria-hidden />
-            <p className="text-[10px] font-bold text-mint-200">Assistant is live</p>
+            <p className="text-[10px] font-bold text-mint-200">Try the assistant</p>
           </div>
           <p className="mt-1 text-[9.5px] leading-relaxed text-fog-dim">
-            4 batches expire this month. Ask what to do first.
+            2 batches expire within 30 days. Ask what to do first.
           </p>
           <Link
             href="/dashboard/assistant"
@@ -263,7 +263,7 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
             <div className="ml-auto flex items-center gap-1.5">
               <span className="hidden items-center gap-1.5 rounded-full border border-white/[0.07] bg-white/[0.02] px-2.5 py-1.5 text-[10px] text-fog-dim sm:flex">
                 <span className="size-1.5 rounded-full bg-mint-500" />
-                Demo workspace
+                Sample data
               </span>
               <span className="hidden text-[10.5px] text-fog-faint xl:block">Thu, 5 Nov 2026</span>
               <button
