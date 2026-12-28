@@ -5,7 +5,7 @@ import { Capabilities } from "@/components/sections/capabilities";
 import { Platform } from "@/components/sections/platform";
 import { ExpiryControl } from "@/components/sections/expiry";
 import { AssistantDemo, Sources } from "@/components/sections/assistant-demo";
-import { Testimonials, Workflow } from "@/components/sections/social-proof";
+import { Workflow } from "@/components/sections/social-proof";
 import { Faq, Pricing } from "@/components/sections/pricing";
 import { Cta } from "@/components/sections/cta";
 import { pageMetadata } from "@/lib/metadata";
@@ -29,7 +29,6 @@ export default function HomePage() {
         <AssistantDemo />
         <Sources />
         <Workflow />
-        <Testimonials />
         <Pricing />
         <Faq />
         <Cta />

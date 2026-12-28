@@ -1023,39 +1023,6 @@ export const branchPerformance = [
   { branch: "Lekki Phase 1", revenue: 1280000, scripts: 172, cover: 84, lowStock: 2 },
 ];
 
-export const trustLogos = [
-  "Cedar Pharmacy",
-  "Wellspring Chemists",
-  "Atlas Care",
-  "Bloom Health Mart",
-  "Northline Pharmacy",
-  "Meridian Drugs",
-];
-
-export const testimonials = [
-  {
-    quote:
-      "We used to find expired stock during the monthly count. Now it is on a screen before it costs us. The first quarter paid for the subscription twice over.",
-    name: "Adaeze Nwankwo",
-    role: "Superintendent Pharmacist, Cedar Pharmacy",
-    initials: "AN",
-  },
-  {
-    quote:
-      "FEFO is the feature I did not know I needed. The counter staff stopped arguing about which pack to pick, and our short-dated losses fell by two thirds.",
-    name: "Yusuf Adeleke",
-    role: "Owner, Northline Pharmacy (4 branches)",
-    initials: "YA",
-  },
-  {
-    quote:
-      "The assistant is careful. It cites what it used, and it refuses to answer when the record is incomplete. That is exactly the behaviour I want behind my counter.",
-    name: "Chinelo Okeke",
-    role: "Clinical Pharmacist, Atlas Care",
-    initials: "CO",
-  },
-];
-
 export const pricing = [
   {
     name: "Counter",

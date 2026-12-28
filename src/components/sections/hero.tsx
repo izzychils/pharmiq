@@ -130,39 +130,6 @@ export function Hero() {
           </div>
         </Reveal>
       </div>
-
-      {/* trust strip */}
-      <div className="relative mt-20 border-y border-white/[0.06] bg-black/20 py-6">
-        <div className="mx-auto flex max-w-[1200px] flex-col items-center gap-5 px-5 sm:px-8 lg:flex-row lg:gap-10">
-          <p className="shrink-0 text-center text-[10.5px] uppercase leading-relaxed tracking-[0.14em] text-fog-faint lg:text-left">
-            Trusted behind the counter at
-            <br className="hidden lg:block" /> independent pharmacies and groups
-          </p>
-          <div className="relative flex w-full overflow-hidden [mask-image:linear-gradient(90deg,transparent,black_10%,black_90%,transparent)]">
-            <div className="flex w-max animate-marquee items-center gap-10 pr-10">
-              {[...Array(2)].map((_, pass) => (
-                <div key={pass} className="flex items-center gap-10">
-                  {[
-                    "Cedar Pharmacy",
-                    "Wellspring Chemists",
-                    "Atlas Care",
-                    "Bloom Health Mart",
-                    "Northline Pharmacy",
-                    "Meridian Drugs",
-                  ].map((name) => (
-                    <span
-                      key={name}
-                      className="whitespace-nowrap text-[13px] font-semibold tracking-tight text-fog-dim/70"
-                    >
-                      {name}
-                    </span>
-                  ))}
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-      </div>
     </section>
   );
 }
